@@ -48,10 +48,10 @@ Trabajo práctico desarrollado en equipo en el marco de la materia **Sistemas Op
 | `-r` | `PERMISOS` | Permisos octales del archivo generado | `550` |
 | `-t` | `RETENCION` | Días a conservar backups viejos | `183` |
 | `-f` | `FRECUENCIA` | Expresión cron para ejecuciones futuras | — |
-| `-n` | — | Sin compresión (genera `.tar`) | off |
-| `-v` | — | Salida detallada (verbose) | off |
-| `-D` | — | Dry-run: muestra acciones sin ejecutar | off |
-| `-V` | — | Muestra la versión y sale | — |
+| `-n` | `NO_COMPRESS` | Sin compresión (genera `.tar`) | off |
+| `-v` | `VERBOSE` | Salida detallada (verbose) | off |
+| `-D` | `DRY_RUN` | Dry-run: muestra acciones sin ejecutar | off |
+| `-V` | `VERSION` | Muestra la versión y sale | — |
 
 ## Ejemplos
 
